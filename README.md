@@ -2,11 +2,13 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:09152B,100:2563EB&text=WELCOME%20TO%20MY%20GITHUB&fontColor=ffffff&fontSize=40&fontAlignY=30&animation=fadeIn"/>
 </p>
 
+
 <p align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=42&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=1000&lines=Liton Ahmed+Niloy;FRONTEND+DEVELOPER;REACT.JS+%7C+NEXT.JS;MODERN+WEB+DEVELOPMENT;OPEN+TO+FREELANCE+PROJECTS)](https://git.io/typing-svg)
-
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=42&duration=3500&pause=1200&color=3B82F6&center=true&vCenter=true&width=1000&lines=LITON+AHMED+NILOY;FRONTEND+DEVELOPER;REACT.JS+%7C+NEXT.JS;MODERN+WEB+DEVELOPMENT;OPEN+TO+FREELANCE+PROJECTS" alt="Typing SVG" />
+  </a>
 </p>
+
 
 ---
 
